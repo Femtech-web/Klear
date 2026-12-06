@@ -1,6 +1,21 @@
 [
  {
   "cycle": null,
+  "started": 1796593064,
+  "ended": 1796593065,
+  "ok": false,
+  "error": "not ready: mode flattening, job {'id': 7, 'kind': 'flatten', 'agent': 'guardian.keel-practice-53ee75.testnet', 'expires_at': 1795064463}",
+  "rescuer": null,
+  "trigger": "manager-silent",
+  "payouts": [],
+  "deliveries": [],
+  "txs": {
+   "rearm": null,
+   "short": null
+  }
+ },
+ {
+  "cycle": null,
   "started": 1796506998,
   "ended": 1796506999,
   "ok": false,
